@@ -1,0 +1,17 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+<h1>{{room.name}}</h1>
+<p>{{ room.description|linebreaks }}</p>
+
+<div>
+    {% if room.video_file %}
+        <video width="640" height="360" controls>
+            <source src="{{ room.video_file.url }}" type="video/mp4">
+            video demo
+        </video>
+    {% endif %}
+</div>
+
+{% endblock %}

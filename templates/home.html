@@ -1,0 +1,20 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+<h1 style="font-size: 28px;">GT Movies Store (Yuhan Wei)</h1>
+<a href="https://ywei380.pythonanywhere.com" target="_blank"> Click here to visit </a>
+
+<div>
+
+    <div>
+        {% for room in rooms %}
+        <div>
+            <h5>{{room.id}} -- <a href="{% url 'room' room.id %}">{{ room.name }}</a></h5>
+        </div>
+        {% endfor %}
+    </div>
+
+</div>
+
+{% endblock %}
